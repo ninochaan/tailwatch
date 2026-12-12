@@ -99,9 +99,18 @@ CoinGecko's onchain endpoints (network `solana`).
 Real output from 12 Dec 2026, briefing the public wallet above.
 Numbers move; the shape is the point.
 
-![Wallet brief](docs/screenshot-brief.png)
-![Why it moved + safety check](docs/screenshot-attribution.png)
-![Long-tail radar](docs/screenshot-radar.png)
+![Wallet brief](https://warungpay.43.228.213.52.sslip.io/tailwatch/screenshot-brief.png)
+![Why it moved + safety check](https://warungpay.43.228.213.52.sslip.io/tailwatch/screenshot-attribution.png)
+![Long-tail radar](https://warungpay.43.228.213.52.sslip.io/tailwatch/screenshot-radar.png)
+
+## Demo
+
+- Demo page (video, screenshots, sample live brief):
+  https://warungpay.43.228.213.52.sslip.io/tailwatch/
+- Demo video (88 seconds):
+  https://warungpay.43.228.213.52.sslip.io/tailwatch/tailwatch-demo.mp4
+- Sample live brief:
+  https://warungpay.43.228.213.52.sslip.io/tailwatch/sample-brief-20261212.txt
 
 ## Notes
 
